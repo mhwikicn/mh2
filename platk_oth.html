@@ -42,8 +42,8 @@ ShowLinks(0, 99);
       <TABLE border="1" cellspacing="0" cellpadding="2" class="cnt-tb2">
         <TBODY>
           <TR>
-            <TD class="tb-th2" width="120">物品</TD>
-            <TD class="tb-th2" width="80">威力</TD>
+            <TD class="tb-th2" width="110">物品</TD>
+            <TD class="tb-th2" width="120">威力</TD>
           </TR>
           <TR>
             <TD class="tb-cell1">小桶爆弹</TD>
@@ -75,7 +75,7 @@ ShowLinks(0, 99);
           </TR>
           <TR>
             <TD class="tb-cell1">对巨龍爆弹</TD>
-            <TD class="tb-cell2">400</TD>
+            <TD class="tb-cell2">160×2.5=400<br>(放置特殊倍率)</TD>
           </TR>
           <TR>
             <TD class="tb-cell1">电击熊爆弹</TD>
@@ -87,7 +87,15 @@ ShowLinks(0, 99);
           </TR>
           <TR>
             <TD class="tb-cell1">回旋镖</TD>
-            <TD class="tb-cell2">8</TD>
+            <TD class="tb-cell2">8<br>(返回时可再次命中)</TD>
+          </TR>
+          <TR>
+            <TD class="tb-cell1">白猫的小桶爆弹<br>(投掷或自爆)</TD>
+            <TD class="tb-cell2">20</TD>
+          </TR>
+          <TR>
+            <TD class="tb-cell1">白猫的大桶爆弹<br>(自爆)</TD>
+            <TD class="tb-cell2">80</TD>
           </TR>
         </TBODY>
       </TABLE>
@@ -124,11 +132,11 @@ ShowLinks(0, 99);
         <TBODY>
           <TR>
             <TD class="tb-th2" width="120">兵器</TD>
-            <TD class="tb-th2" width="80">威力</TD>
+            <TD class="tb-th2" width="100">威力</TD>
           </TR>
           <TR>
             <TD class="tb-cell1">大型弩炮</TD>
-            <TD class="tb-cell2">100</TD>
+            <TD class="tb-cell2">50×2</TD>
           </TR>
           <TR>
             <TD class="tb-cell1">大炮</TD>
@@ -144,11 +152,11 @@ ShowLinks(0, 99);
           </TR>
           <TR>
             <TD class="tb-cell1">击龍枪（战斗街）</TD>
-            <TD class="tb-cell2">255×2支</TD>
+            <TD class="tb-cell2">255×2支<br>(每支最多2次)<br>(每次间隔20帧)</TD>
           </TR>
           <TR>
             <TD class="tb-cell1">击龍枪（修雷德城）</TD>
-            <TD class="tb-cell2">255×3次<br>(每0.8秒1次)</TD>
+            <TD class="tb-cell2">255<br>(最多3次)<br>(每次间隔25帧)</TD>
           </TR>
           <TR>
             <TD class="tb-cell1">城门（修雷德城）</TD>
@@ -265,7 +273,7 @@ ShowLinks(0, 99);
             <TD class="tb-cell2">睡眠蓄积 50</TD>
           </TR>
           <TR>
-            <TD class="tb-cell1">青蛙鱼饵</TD>
+            <TD class="tb-cell1">青蛙钓饵</TD>
             <TD class="tb-cell2">100</TD>
             <TD class="tb-cell2">垂钓水龙固伤<BR>无视其他因素</TD>
           </TR>
@@ -282,9 +290,9 @@ ShowLinks(0, 99);
         </TBODY>
       </TABLE>
       </TD>
-      <TD valign="top" class="tb-cell0" colspan="2">除青蛙鱼饵外，左表所示项目全部属于“无”系统攻击，不受怪物肉质影响，<BR>
+      <TD valign="top" class="tb-cell0" colspan="2">除青蛙钓饵外，左表所示项目全部属于“无”系统攻击，不受怪物肉质影响，<BR>
       但会受到状态追加倍率和全体防御率影响。<BR>
-      青蛙鱼饵的垂钓伤害值固定，属于游戏机制造成的体力扣除，非攻击系统伤害，不受其他因素影响。<BR>
+      青蛙钓饵的垂钓伤害值固定，属于游戏机制造成的体力扣除，非攻击系统伤害，不受其他因素影响。<BR>
       <BR>
       挑衅（拳击）与脚踢受会心率影响。<BR>
       <BR>
@@ -310,61 +318,69 @@ ShowLinks(0, 99);
       <TABLE border="1" cellspacing="0" cellpadding="2" class="cnt-tb2">
         <TBODY>
           <TR>
-            <TD class="tb-th2" width="170">状态</TD>
-            <TD class="tb-th2" width="55">倍率<BR>（存疑）</TD>
+            <TD class="tb-th2" width="210">状态<BR>（部分信息来自反编译项目）</TD>
+            <TD class="tb-th2" width="45">倍率</TD>
           </TR>
           <TR>
-            <TD class="tb-cell1">麻痹状态中　（大部分怪物）</TD>
+            <TD class="tb-cell1">麻痹状态中<br>（非麻痹陷阱状态）<br>（黑龍家族除外）<br>（角龙家族需在地下）<br>（雪狮/桃毛/金狮需在地表）</TD>
             <TD class="tb-cell3">1.1倍&nbsp;</TD>
           </TR>
           <TR>
-            <TD class="tb-cell1">岩石拟态中　（岩龙）</TD>
+            <TD class="tb-cell1">拟态中<br>（岩龙）</TD>
             <TD class="tb-cell3">1.1倍&nbsp;</TD>
           </TR>
           <TR>
-            <TD class="tb-cell1">进食中<BR>（大名盾蟹/将军镰蟹）</TD>
+            <TD class="tb-cell1">进食中<BR>（各种具有进食动作的怪物）<br>（钢/炎龍开始进食后为1.0）<br>（进食肉饵时动作后段为1.0）</TD>
             <TD class="tb-cell3">1.1倍&nbsp;</TD>
           </TR>
           <TR>
-            <TD class="tb-cell1">落穴　（陷落期间）</TD>
+            <TD class="tb-cell1">落穴中<br>（仅起始陷落动作期间为1.1）<br>（开始挣扎后恢复为1.0）</TD>
             <TD class="tb-cell3">1.1倍&nbsp;</TD>
           </TR>
           <TR>
-            <TD class="tb-cell1">睡眠状态中　（首次攻击）</TD>
+            <TD class="tb-cell1">睡眠状态中<br>（首次非玩家来源伤害）<br>（武器攻击伤害仍为1.0）</TD>
             <TD class="tb-cell3">3.0倍&nbsp;</TD>
           </TR>
           <TR>
-            <TD class="tb-cell1">待补充…</TD>
-            <TD class="tb-cell3">…&nbsp;</TD>
+            <TD class="tb-cell1">特殊状态<br>（黑龍被城门击倒瞬间，存疑）</TD>
+            <TD class="tb-cell3">1.1倍&nbsp;</TD>
+          </TR>
+          <TR>
+            <TD class="tb-cell1">怪物来源伤害<br>（与上述倍率叠加计算）<br>（视为无系统攻击，无视肉质）<br>（白猫的爆弹仍为1.0倍）</TD>
+            <TD class="tb-cell3">0.25倍</TD>
           </TR>
         </TBODY>
       </TABLE>
       </TD>
       <TD class="tb-cell0" valign="top" colspan="2">怪物在特定的状态下受到攻击时，其伤害根据左表进行追加。<BR>
-      该倍率影响除属性伤害（火/水/雷/龍/冰）外的其他所有攻击伤害系统。<BR>
-      顺便一提，本作中怪物在麻痹状态下所受伤害会固定增加。<BR>
+      <b>该倍率影响除属性伤害（火/水/雷/龍/冰）外的其他所有攻击伤害系统。</b><BR>
+      顺便一提，本作中大部分怪物在麻痹状态下所受伤害会固定增加。<BR>
       但麻痹陷阱造成的并非“麻痹”状态而是“麻木”状态，因此不会增加伤害。<BR>
       一角龙、角龙由于音爆等效果在地下挣扎的状态不属于落穴状态。<BR>
-      <BR>
       （2006/04/25 追记）<BR><BR>
       经过测试发现睡眠状态不会影响武器伤害（即“眠斩无用”），只影响部分特殊伤害。<BR>
       已确认睡眠状态下3倍伤害的来源有：小桶爆弹、小桶爆弹Ｇ、大桶爆弹、大桶爆弹Ｇ、<BR>
       支给专用大桶爆弹、电击熊爆弹、爆雷针、击龍枪（战斗街&修雷德城）。<BR>
-      已确认飞空爆弹/飞空爆弹Ｇ、大型弩弹、大炮弹、击龍枪（大斗技场）伤害不受睡眠状态影响。<BR>
-      据此推测睡眠3倍伤害可能限定为“静态伤害来源”，具体情况仍需进一步研究。<BR>
-      <BR>
+      已确认飞空爆弹/飞空爆弹Ｇ、大型弩弹、大炮弹、击龍枪（大斗技场）不受睡眠状态影响。<BR>
+      据此推测睡眠3倍伤害可能限定为非玩家来源的“静态伤害来源”，具体情况仍需进一步研究。<BR>
       （2024/03/15 追记）<BR><BR>
       进一步测试发现状态追加倍率可能因怪物而异，例如角龙/一角龙在麻痹测试中未检测到状态追加倍率……<BR>
       对所有怪物进行状态追加倍率测试可能较为困难……<BR>
-      <BR>
       （2024/03/16 追记）<BR><BR>
+      通过分析反编译项目，确认并补充了更多的倍率信息，但并未一一测试：<br>
+      　飞空爆弹/飞空爆弹Ｇ、大型弩弹、大炮弹、击龍枪（大斗技场）等来自玩家的直接攻击对象<BR>
+      属于玩家来源伤害；<BR>
+      　小桶爆弹、小桶爆弹Ｇ、大桶爆弹、大桶爆弹Ｇ、支给专用大桶爆弹、电击熊爆弹、爆雷针、<BR>
+      击龍枪（战斗街&修雷德城）、火药岩落地、爆炸型岩石、各种怪物的攻击属于非玩家来源伤害；<BR>
+      　怪物之间的攻击按照“无”系统计算伤害，无视肉质，除白猫的爆弹外，统一叠加0.25的倍率。<BR>
+      （2026/12/27 追记）<BR><BR>
       </TD>
     </TR>
   </TBODY>
 </TABLE>
 <BR>
 <BR>
-Last update : 2024/08/28<BR>
+Last update : 2026/12/27<BR>
 <BR>
 <BR>
 <BR>
