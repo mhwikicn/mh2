@@ -126,7 +126,7 @@ shopName[5] = "<A href=\"../shop.html#04\"  target=\"shop\">江波村食材店</
 shopName[6] = "<A href=\"../shop.html#05\"  target=\"shop\">江波村道具店</A>";
 shopName[7] = "<A href=\"../shop.html#06\"  target=\"shop\">科科特村的行商青年</A>";
 shopName[8] = "<A href=\"../shop.html#07\"  target=\"shop\">科科特村杂货店</A>";
-shopName[9] = "<A href=\"../shop.html#08\"  target=\"shop\">东多尔玛街门的随性杂货商</A>";
+shopName[9] = "<A href=\"../shop.html#08\"  target=\"shop\">东多尔玛街门的随性的杂货商</A>";
 shopName[10] = "<A href=\"../shop.html#09\"  target=\"shop\">东多尔玛街酒场杂货店</A>";
 shopName[11] = "<A href=\"../shop.html#0a\"  target=\"shop\">东多尔玛街食材店</A>";
 shopName[12] = "<A href=\"../shop.html#0b\"  target=\"shop\">东多尔玛街调合店</A>";
